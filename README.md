@@ -1,6 +1,7 @@
-# Event Pipeline
-
-Real-time event streaming and analytics pipeline with a live monitoring dashboard.
+unzip ~/Downloads/consumer.zip
+unzip ~/Downloads/producer.zip
+ls producer consumer
+toring dashboard.
 
 **Stack:** Java 21, Spring Boot, Apache Kafka, PostgreSQL, Redis, React (TypeScript), Docker
 

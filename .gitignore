@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Java / Maven
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
